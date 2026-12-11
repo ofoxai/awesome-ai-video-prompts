@@ -10,6 +10,7 @@
 - [Case 76: Irish Pub Dialogue Test (爱尔兰酒吧口播测试) — by u/svenhonor06](#case-76)
 - [Case 89: The Last Croissant: Two-Person Dialogue (最后一只可颂的双人口型对话) — by ClipRush Team](#case-89)
 - [Case 97: The Lighthouse Keeper (风雨中的灯塔守护者) — by PixelDojo](#case-97)
+- [Case 134: Wan 3.0 Prime · One Line on a Golden-Hour Bench (Wan 3.0 Prime · 夕阳长椅上的一句推荐) — by Harold / KreatorFlow](#case-134)
 
 <a id="case-9"></a>
 ### Case 9: Emotional Realism — Graduate in a Blue Gown (情绪写实·毕业袍女孩) — by Alibaba
@@ -188,5 +189,28 @@ A lighthouse keeper in a yellow raincoat pushes open a heavy door at the top of 
 **来源**：PixelDojo · [原帖](https://pixeldojo.ai/guides/wan-3-0-prompting-guide)
 
 <sub>Preview © 2026 PixelDojo · Prompt by PixelDojo</sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-134"></a>
+### Case 134: Wan 3.0 Prime · One Line on a Golden-Hour Bench (Wan 3.0 Prime · 夕阳长椅上的一句推荐) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-134"><img src="../../../images/wan-3/case134/preview.webp" width="394" alt="Wan 3.0 Prime · One Line on a Golden-Hour Bench"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-134)
+
+<details>
+<summary><strong>Prompt</strong> — A young woman in a denim jacket sits on a park bench in golden hour light, looks into the camera and says: "I tried every app. This one actually stuck…</summary>
+
+~~~~text
+A young woman in a denim jacket sits on a park bench in golden hour light, looks into the camera and says: "I tried every app. This one actually stuck." She smiles and shrugs. Handheld medium close-up, soft background.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 6s · 1080p · 9:16 · on
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-talking-head)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
 
 [Back to top](#table-of-contents)

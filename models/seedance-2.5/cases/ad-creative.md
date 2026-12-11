@@ -20,6 +20,7 @@
 - [Case 118: A Garage Fashion Film with a Black BMW (黑色宝马车库时装短片) — by @MissDelulu9](#case-118)
 - [Case 121: Winter Fashion on a Snowy Cabin Porch (雪林木屋的冬装广告) — by @ClaraOnAI](#case-121)
 - [Case 123: A Civilization inside a Pocket Watch (怀表中的文明时光) — by @itxabdullaa](#case-123)
+- [Case 130: White-Studio Fashion with a Red Lollipop (白棚木椅与红色棒棒糖) — by @MissDelulu9](#case-130)
 
 <a id="case-12"></a>
 ### Case 12: Fruit biscuit commercial (果味饼干广告片) — by ByteDance
@@ -1081,5 +1082,50 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 **来源**：[@itxabdullaa](https://x.com/itxabdullaa) · [原帖](https://x.com/itxabdullaa/status/2125206906918838398)
 
 <sub>Preview © 2026 <a href="https://x.com/itxabdullaa/status/2125206906918838398">@itxabdullaa</a> · Prompt by <a href="https://x.com/itxabdullaa/status/2125206906918838398">@itxabdullaa</a></sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-130"></a>
+### Case 130: White-Studio Fashion with a Red Lollipop (白棚木椅与红色棒棒糖) — by @MissDelulu9
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-130"><img src="../../../images/seedance-2.5/case130/preview.webp" width="393" alt="White-Studio Fashion with a Red Lollipop"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-130)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange gradi…</summary>
+
+~~~~text
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle, skin tone and body proportions.
+
+ENVIRONMENT: Endless white infinity studio with glossy reflective floor and soft shadows. One wooden chair with black padded seat and backrest.
+
+CINEMATIC SEQUENCE:
+
+0–1.5s: Extreme close-up. Character lies face-down, head on bent arm, slides a finger across the floor. Red lollipop between lips. Playful eye contact with camera.
+
+1.5–3.3s: Low-angle runway tracking shot. Character walks confidently with elegant model-like steps, dragging the same chair upside down with one hand while holding the lollipop in the other.
+
+3.3–5s: Wide editorial shot. Character sits backward on the chair, one hand holding the lollipop, the other resting over the backrest. Confident direct gaze.
+
+5–6.4s: Medium close-up. Character stands beside the chair, leans against it, grips the backrest, playfully bites the red necktie and winks.
+
+6.4–8s: Low-angle shot. Character leans backward against the chair, arms resting on its backrest, legs crossed, lollipop between lips. Camera performs a cinematic orbit and push-in.
+
+8–10s: Extreme beauty close-up. Character pulls the lollipop away, winks, then gives an intense gaze and mischievous smirk. Finish with a dramatic push-in toward the eyes.
+
+CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic tracking, cinematic orbits and rapid push-ins. Use 35mm, 50mm and 85mm lens aesthetics.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@MissDelulu9](https://x.com/MissDelulu9) · [原帖](https://x.com/MissDelulu9/status/2127976693298352393)
+
+<sub>Preview © 2026 <a href="https://x.com/MissDelulu9/status/2127976693298352393">@MissDelulu9</a> · Prompt by <a href="https://x.com/MissDelulu9/status/2127976693298352393">@MissDelulu9</a></sub>
 
 [Back to top](#table-of-contents)

@@ -47,6 +47,10 @@
 - [Case 125: The Last Showing: Cinema Outbreak (最后一场电影：影院异变) — by @john_my07](#case-125)
 - [Case 126: A Katana against the Glass-Tower Beast (玻璃大厦前的持剑女侠) — by @laviniavelle](#case-126)
 - [Case 127: A Golden-Hour Wedding beneath the Trees (夕阳树影下的婚礼) — by @ZaraIrahh](#case-127)
+- [Case 129: A Rain-Soaked Temple Side Kick (雨中古寺前的凌空侧踢) — by @AyeshaEvie](#case-129)
+- [Case 132: Close-Quarters Combat in a Golden Hotel Lobby (金色酒店大堂中的近身对决) — by @Xaroon_x](#case-132)
+- [Case 134: A White Eagle Rescues the Snow-Valley Warrior (白鹰救起雪谷中的女战士) — by @laviniavelle](#case-134)
+- [Case 137: Gravity Turns a Manhattan Taxi Chase Sideways (曼哈顿出租车追逐中的重力翻转) — by @Xaroon_x](#case-137)
 
 <a id="case-1"></a>
 ### Case 1: Guardian robot and grandmother, nine-shot storyboard (守护机器人与老奶奶 · 九宫格分镜) — by ByteDance
@@ -2649,5 +2653,165 @@ Maintain consistent character identities, hands, wedding dress details, and ligh
 **来源**：[@ZaraIrahh](https://x.com/ZaraIrahh) · [原帖](https://x.com/ZaraIrahh/status/2124736942377972169)
 
 <sub>Preview © 2026 <a href="https://x.com/ZaraIrahh/status/2124736942377972169">@ZaraIrahh</a> · Prompt by <a href="https://x.com/ZaraIrahh/status/2124736942377972169">@ZaraIrahh</a></sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-129"></a>
+### Case 129: A Rain-Soaked Temple Side Kick (雨中古寺前的凌空侧踢) — by @AyeshaEvie
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-129"><img src="../../../images/seedance-2.5/case129/preview.webp" width="700" alt="A Rain-Soaked Temple Side Kick"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-129)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved …</summary>
+
+~~~~text
+Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttoned black suit jacket with rolled sleeves (no shirt) and black pants leaps horizontally into a mid-air side kick, sending a burst of mist and water droplets flying. He lands hard in a wide, low combat stance, holding a sleek metal blade back in his right hand with his left arm extended forward as a massive explosion of water spray, mist, and small debris erupts beside him. Cool moody lighting, dramatic rain streaks, water dripping from his jacket and arm, high-speed action cinematography, shallow depth of field, fading to black at the end.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@AyeshaEvie](https://x.com/AyeshaEvie) · [原帖](https://x.com/AyeshaEvie/status/2125965504036982938)
+
+<sub>Preview © 2026 <a href="https://x.com/AyeshaEvie/status/2125965504036982938">@AyeshaEvie</a> · Prompt by <a href="https://x.com/AyeshaEvie/status/2125965504036982938">@AyeshaEvie</a></sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-132"></a>
+### Case 132: Close-Quarters Combat in a Golden Hotel Lobby (金色酒店大堂中的近身对决) — by @Xaroon_x
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-132"><img src="../../../images/seedance-2.5/case132/preview.webp" width="700" alt="Close-Quarters Combat in a Golden Hotel Lobby"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-132)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — THE LAST ASSASSIN — CINEMATIC ACTION  ENGINE DIRECTIVE: Create an exactly 30-second, 16:9 hyper-realistic Hollywood action sequence, 60 FPS target, in…</summary>
+
+~~~~text
+THE LAST ASSASSIN — CINEMATIC ACTION
+
+ENGINE DIRECTIVE:
+Create an exactly 30-second, 16:9 hyper-realistic Hollywood action sequence, 60 FPS target, inside a luxurious golden hotel lobby.
+
+REFERENCES:
+@image1 = Male protagonist identity and body.
+@image2 = Male antagonist.
+@image3 = Luxury hotel environment.
+
+IDENTITY LOCK: Preserve @image1's exact face, hairstyle, beard, skin texture and physique. Never alter identity.
+
+PROTAGONIST: Black tactical jacket, black inner shirt, black cargo trousers, combat boots and wristwatch. Compact black combat knife.
+
+ANTAGONIST: Muscular male, short dark hair, beard, facial scar, fitted black business suit, white shirt, loosened black tie and matte-black handgun. Two additional male security fighters in matching suits.
+
+ENVIRONMENT: Grand luxury hotel lobby, cream-and-gold marble walls, decorative columns, crystal chandeliers, dark wooden reception desk and reflective marble floor. Warm golden cinematic lighting. Preserve architecture and layout.
+
+CINEMATOGRAPHY: Hollywood martial arts, extreme macro close-ups of eyes, hands, weapons, shoes and facial expressions. Dynamic tracking, low angles, 180-degree camera orbits, shallow depth of field, realistic impacts, detailed fabric physics and dramatic slow motion.
+
+TIMELINE
+
+00–03: Protagonist stands in hotel lobby. Camera pushes into extreme eye macro. Security guards approach.
+
+03–06: First attacker charges. Protagonist dodges, counterstrikes and throws him onto marble.
+
+06–09: Macro shots of shoes, knife grip, eyes and facial expressions. Second attacker grabs from behind; protagonist escapes and counters.
+
+09–12: Dramatic slow-motion spinning kick. Attacker falls. Realistic blazer and hair movement.
+
+12–15: Antagonist raises handgun near reception. Macro weapon and eye shots. Gunshot hits marble column; protagonist takes cover.
+
+15–18: Protagonist emerges, performs a close-quarters disarming maneuver. Handgun slides across marble.
+
+18–21: Two security fighters attack from opposite directions. Camera orbits protagonist as he counters both.
+
+21–24: Extreme eye macro followed by dramatic slow-motion spinning kick. Final antagonist falls.
+
+24–27: Camera glides across fallen fighters and dropped weapon. Protagonist adjusts his jacket and tie.
+
+27–30: Golden cinematic close-up. Protagonist turns toward camera and gives a confident sideways glance. Dramatic ending.
+
+AUDIO
+
+Original Hollywood action soundtrack: deep bass, orchestral strings, aggressive percussion. Synchronized punches, kicks, footsteps, fabric movement, gunshots, metallic sounds and environmental ambience.
+
+CONTINUITY RULES
+
+Preserve @image1, @image2 and @image3 throughout. Consistent faces, outfits, weapons and architecture. Slow motion at 09–12 and 21–24. Realistic physics, natural movement, cinematic transitions. No distorted faces, duplicated limbs, teleportation, random changes, subtitles or watermarks.
+
+FINAL RESULT: One seamless 30-second photorealistic Hollywood assassin fight with spectacular macro cinematography, slow-motion combat and premium blockbuster visuals.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · Wizstar AI · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@Xaroon_x](https://x.com/Xaroon_x) · [原帖](https://x.com/Xaroon_x/status/2123060264694132917)
+
+<sub>Preview © 2026 <a href="https://x.com/Xaroon_x/status/2123060264694132917">@Xaroon_x</a> · Prompt by <a href="https://x.com/Xaroon_x/status/2123060264694132917">@Xaroon_x</a></sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-134"></a>
+### Case 134: A White Eagle Rescues the Snow-Valley Warrior (白鹰救起雪谷中的女战士) — by @laviniavelle
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-134"><img src="../../../images/seedance-2.5/case134/preview.webp" width="700" alt="A White Eagle Rescues the Snow-Valley Warrior"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-134)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone…</summary>
+
+~~~~text
+High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone pillars anchored to the frozen ground by heavy iron chains under a moody overcast sky with cold slate-blue and white lighting The sequence opens with a giant black eagle with speckled dark plumage and a sharp hooked beak soaring over the chained stone ruins as a hooded female warrior in dark armor and a flowing red and black cloak looks up in shock The giant black eagle swoops down, grabs the warrior in its talons, and slams her hard onto the snow covered ground kicking up plumes of snow as she struggles on her back while the massive bird screeches and looms over her with wide wings. Suddenly, a giant white eagle with snow-white feathers and piercing eyes dives down and drives the black eagle back, triggering a fierce mid-air aerial battle between the black eagle and the white eagle above the snowy valley and chained pillars with dark feathers scattering through the air as they clash with beaks and talons After the black eagle retreats, the giant white eagle lands in a burst of snow before the warrior; she rises, mounts onto the white eagle's back, and the white eagle leaps into flight, carrying her high over the frozen landscape, snow-covered mountains and chained stone towers toward the distant horizon. Dynamic camera movement sweeping aerial tracking shots, dramatic low-angle action shots cinematic motion blur realistic snow spray and feather physics epic fantasy tone.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@laviniavelle](https://x.com/laviniavelle) · [原帖](https://x.com/laviniavelle/status/2126537953014886782)
+
+<sub>Preview © 2026 <a href="https://x.com/laviniavelle/status/2126537953014886782">@laviniavelle</a> · Prompt by <a href="https://x.com/laviniavelle/status/2126537953014886782">@laviniavelle</a></sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-137"></a>
+### Case 137: Gravity Turns a Manhattan Taxi Chase Sideways (曼哈顿出租车追逐中的重力翻转) — by @Xaroon_x
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-137"><img src="../../../images/seedance-2.5/case137/preview.webp" width="700" alt="Gravity Turns a Manhattan Taxi Chase Sideways"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-137)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 as the protagonist and @image2 as the antagonist. Use the uploaded char…</summary>
+
+~~~~text
+Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 as the protagonist and @image2 as the antagonist. Use the uploaded character references to preserve both characters’ facial identity, hairstyle, body proportions, and appearance throughout the entire video.
+
+SCENE 1 — THE CHASE (0–6s): A crowded Manhattan street filled with yellow taxis, towering skyscrapers, and pedestrians. @image1, wearing a tailored black suit and white shirt, sprints through traffic as @image2, dressed in a black hooded outfit, pursues him. Low-angle tracking shots follow their movements. A massive truck passes between them as they narrowly avoid a collision.
+
+SCENE 2 — GRAVITY BREAKS (6–13s): The street suddenly tilts sideways. Yellow taxis lift into the air, rotating slowly as gravity shifts. @image1 slides beneath a moving vehicle and leaps onto the side of a taxi. @image2 runs across the tilted street, jumping between suspended cars. Dust, shattered glass, and debris fill the environment. Use dynamic camera rotations and realistic vehicle physics.
+
+SCENE 3 — THE CITY TURNS UPSIDE DOWN (13–20s): Buildings rotate around the characters as the urban environment transforms into a vertical canyon. @image1 leaps through the open rear doors of a moving delivery truck, then launches himself toward a nearby rooftop. @image2 follows, jumping across floating vehicles and narrowly avoiding falling debris. Show breathtaking aerial perspectives, dramatic close-ups, and a dizzying sense of height.
+
+SCENE 4 — THE ROOFTOP CLIMAX (20–26s): @image1 lands hard on a rooftop, rolls, and rises into a crouched defensive stance. @image2 appears across the shifting city canyon, gripping a fire escape as the buildings continue rotating. Suspended yellow taxis and debris drift through the background. End with a dramatic wide shot of both characters facing each other across the impossible cityscape.
+
+VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 widescreen, ARRI Alexa 65, 35mm anamorphic lens, realistic skin textures, physically accurate lighting, volumetric dust, cinematic motion blur, natural character movement, detailed urban architecture, high-contrast daylight, and seamless action continuity. Maintain consistent character identity and wardrobe. No cartoon effects, no extra protagonists, no identity changes, no text, no logos, no watermarks.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · Frameo · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@Xaroon_x](https://x.com/Xaroon_x) · [原帖](https://x.com/Xaroon_x/status/2124806317655138351)
+
+<sub>Preview © 2026 <a href="https://x.com/Xaroon_x/status/2124806317655138351">@Xaroon_x</a> · Prompt by <a href="https://x.com/Xaroon_x/status/2124806317655138351">@Xaroon_x</a></sub>
 
 [Back to top](#table-of-contents)

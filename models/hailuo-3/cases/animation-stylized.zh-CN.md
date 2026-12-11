@@ -25,6 +25,7 @@
 - [Case 162: The Office Monkey’s Keyboard Crisis (办公室猴子的键盘危机) — by @EndFolding79421](#case-162)
 - [Case 168: The Dragon Overcooks the Sausage (小龙把烤肠的火开大了) — by @ou_zhen599](#case-168)
 - [Case 179: The Hamsters’ Sunflower-Seed Heist (仓鼠会议桌上的瓜子争夺) — by @DeCat2025](#case-179)
+- [Case 200: Milo the Fox Reaches for the Moon (小狐狸米洛的月光心愿) — by @aniyaintel](#case-200)
 
 <a id="case-12"></a>
 ### Case 12: An 1890s Bird Plate Draws Itself (自动绘成的 1890 年代鸟类图鉴) — by @Dheepanratnam
@@ -9581,5 +9582,36 @@ Overly dramatic low gangster-movie music at first, tiny paw taps, nervous squeak
 **来源**：@DeCat2025 · [原帖](https://x.com/DeCat2025/status/2101610209974067374)
 
 <sub>Preview © 2026 @DeCat2025 · Prompt by @DeCat2025</sub>
+
+[回到目录](#table-of-contents)
+
+<a id="case-200"></a>
+### Case 200: Milo the Fox Reaches for the Moon (小狐狸米洛的月光心愿) — by @aniyaintel
+
+<a href="https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-200"><img src="../../../images/hailuo-3/case200/preview.webp" width="700" alt="Milo the Fox Reaches for the Moon"></a>
+
+▶ [在 ofox.ai 观看完整视频](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-200)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — A tiny adorable orange fox cub named Milo lives in a cozy little forest beneath a giant ancient oak tree. One magical night, Milo looks up at the enor…</summary>
+
+~~~~text
+A tiny adorable orange fox cub named Milo lives in a cozy little forest beneath a giant ancient oak tree. One magical night, Milo looks up at the enormous glowing full moon reflected in a quiet lake. He reaches his tiny paw toward the moon, wishing he could touch it.
+
+A gentle breeze moves through the grass and fireflies sparkle around him. Milo suddenly notices a beautiful glowing feather floating down from the sky. His eyes widen with wonder.
+
+Camera: Slow cinematic push-in toward Milo, then tilt upward toward the glowing moon.
+
+Mood: Magical, peaceful, emotional.
+~~~~
+
+</details>
+
+**参数**：MiniMax H3 · Hailuo AI · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：@aniyaintel · [原帖](https://x.com/aniyaintel/status/2095362627677438174)
+
+<sub>Preview © 2026 @aniyaintel · Prompt by @aniyaintel</sub>
 
 [回到目录](#table-of-contents)

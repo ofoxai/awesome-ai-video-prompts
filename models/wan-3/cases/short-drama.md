@@ -10,6 +10,7 @@
 - [Case 74: Night Marina UGC — The Leap (夜游码头 UGC·纵身一跃) — by u/mementomori2344323](#case-74)
 - [Case 75: An Ordinary Seoul Summer Day (首尔普通夏日的一天) — by u/TimeCounty7878](#case-75)
 - [Case 121: One Suspenseful Take beneath the Police Tape (穿过警戒线的悬疑长镜头) — by WeShop](#case-121)
+- [Case 138: Wan 3.0 Prime · A Lantern beneath the Northern Lights (Wan 3.0 Prime · 雪林木屋与极光下的提灯) — by Harold / KreatorFlow](#case-138)
 
 <a id="case-11"></a>
 ### Case 11: Comedy Short — The Director and the Nepo Star (喜剧短片·导演与关系户) — by Alibaba
@@ -455,5 +456,28 @@ Camera movement: Stop the active orbit. Keep only a minute handheld dip, lateral
 **来源**：WeShop · [原帖](https://www.weshop.ai/solutions/ai-video-generation/wan-3-0-single-take-suspense)
 
 <sub>Preview © 2026 WeShop · Prompt by WeShop</sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-138"></a>
+### Case 138: Wan 3.0 Prime · A Lantern beneath the Northern Lights (Wan 3.0 Prime · 雪林木屋与极光下的提灯) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-138"><img src="../../../images/wan-3/case138/preview.webp" width="700" alt="Wan 3.0 Prime · A Lantern beneath the Northern Lights"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-138)
+
+<details>
+<summary><strong>Prompt</strong> — A small wooden cabin in a snowy pine forest at night. At the start, snow falls softly and the windows glow orange. In the middle, the door opens and a…</summary>
+
+~~~~text
+A small wooden cabin in a snowy pine forest at night. At the start, snow falls softly and the windows glow orange. In the middle, the door opens and a man in a red knitted hat steps out holding a lantern. At the end, he looks up as green northern lights ripple across the sky. Slow, steady push in.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 8s · 1080p · 16:9 · off
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-snow-cabin)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
 
 [Back to top](#table-of-contents)

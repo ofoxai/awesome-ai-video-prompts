@@ -31,6 +31,8 @@
 - [Case 171: The City Becomes a Giant (铸剑之城化作巨人) — by @DeCat2025](#case-171)
 - [Case 181: A Cork of Light from a Pumpkin (拔开南瓜蒂，暖光涌出) — by @GlennHasABeard](#case-181)
 - [Case 191: A Golden Seam Opens in Velvet (抚过天鹅绒，金色光缝浮现) — by @GlennHasABeard](#case-191)
+- [Case 193: A Wax Sheet Rolls Itself Up (蜡片自行卷起) — by @GlennHasABeard](#case-193)
+- [Case 198: H3 Max · Ink Below a Clear Waterline (H3 Max · 清水边界下的墨云) — by @GlennHasABeard](#case-198)
 
 <a id="case-8"></a>
 ### Case 8: The Sky Descends Like a Giant Wall over a Suburban Street (整片天空如巨墙压向郊区街道) — by @cocktailpeanut
@@ -1006,6 +1008,56 @@ the nap flipping dark in a band behind the fingers with a soft brushed hush, and
 
 **参数**：MiniMax H3 · ComfyUI · 未标注 · 15s · 未标注 · 未标注 · 未标注
 **来源**：@GlennHasABeard · [原帖](https://x.com/GlennHasABeard/status/2103613782467457079)
+
+<sub>Preview © 2026 @GlennHasABeard · Prompt by @GlennHasABeard</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-193"></a>
+### Case 193: A Wax Sheet Rolls Itself Up (蜡片自行卷起) — by @GlennHasABeard
+
+<a href="https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-193"><img src="../../../images/hailuo-3/case193/preview.webp" width="700" alt="A Wax Sheet Rolls Itself Up"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-193)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — peels itself up from the left edge and curls back in one smooth piece</summary>
+
+~~~~text
+peels itself up from the left edge and curls back in one smooth piece
+~~~~
+
+</details>
+
+**参数**：MiniMax H3 · ComfyUI · 未标注 · 15s · 未标注 · 未标注 · 未标注
+**来源**：@GlennHasABeard · [原帖](https://x.com/GlennHasABeard/status/2116956853754101921)
+
+<sub>Preview © 2026 @GlennHasABeard · Prompt by @GlennHasABeard</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-198"></a>
+### Case 198: H3 Max · Ink Below a Clear Waterline (H3 Max · 清水边界下的墨云) — by @GlennHasABeard
+
+<a href="https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-198"><img src="../../../images/hailuo-3/case198/preview.webp" width="700" alt="H3 Max · Ink Below a Clear Waterline"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-198)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — the top third of the water never darkens</summary>
+
+~~~~text
+the top third of the water never darkens
+~~~~
+
+</details>
+
+**参数**：MiniMax H3 Max · 未标注 · 未标注 · 15s · 未标注 · 未标注 · 未标注
+**来源**：@GlennHasABeard · [原帖](https://x.com/GlennHasABeard/status/2100206062225788986)
 
 <sub>Preview © 2026 @GlennHasABeard · Prompt by @GlennHasABeard</sub>
 
