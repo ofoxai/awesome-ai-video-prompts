@@ -35,6 +35,11 @@
 - [Case 120: Following a Red Kite over the Valley (追随红风筝俯瞰山谷) — by Mage](#case-120)
 - [Case 122: An Imperfect Morning Dog Vlog (清晨遛狗的真实感 Vlog) — by @cheerselflin](#case-122)
 - [Case 131: The Nomad and the Skeleton Camels (老旅人与骸骨骆驼) — by u/PlaceBitter9636](#case-131)
+- [Case 133: Wan 3.0 Prime · Noodles over a Flaming Wok (Wan 3.0 Prime · 夜市铁锅的火焰炒面) — by Harold / KreatorFlow](#case-133)
+- [Case 135: Wan 3.0 Prime · A Maple Leaf among the Koi (Wan 3.0 Prime · 枫叶落入锦鲤池) — by Harold / KreatorFlow](#case-135)
+- [Case 136: Wan 3.0 Prime · A Lighthouse in a Dusk Storm (Wan 3.0 Prime · 暮色风暴中的海岬灯塔) — by Harold / KreatorFlow](#case-136)
+- [Case 137: Wan 3.0 Prime · A Paper Plane through the Library (Wan 3.0 Prime · 纸飞机掠过阳光图书馆) — by Harold / KreatorFlow](#case-137)
+- [Case 142: A Golden Retriever Splashes into the Sunset Surf (金毛犬奔入夕阳海浪) — by aditra](#case-142)
 
 <a id="case-2"></a>
 ### Case 2: Ambush from Ten Sides — Pipa on the Loess Ridge (十面埋伏) — by Alibaba
@@ -916,5 +921,122 @@ Detailed weathered bone textures, eerie fog rolling over the stone ground, rhyth
 **来源**：u/PlaceBitter9636 · [原帖](https://www.reddit.com/r/Akool_Official/comments/1xlspqg/tested_wan_30_on_akool_following_the_skeleton/)
 
 <sub>Preview © 2026 u/PlaceBitter9636 · Prompt by u/PlaceBitter9636</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-133"></a>
+### Case 133: Wan 3.0 Prime · Noodles over a Flaming Wok (Wan 3.0 Prime · 夜市铁锅的火焰炒面) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-133"><img src="../../../images/wan-3/case133/preview.webp" width="394" alt="Wan 3.0 Prime · Noodles over a Flaming Wok"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-133)
+
+<details>
+<summary><strong>Prompt</strong> — Close-up of a street food cook tossing noodles in a flaming wok at night. Sparks and steam rise, neon signs blur in the background. The camera slowly …</summary>
+
+~~~~text
+Close-up of a street food cook tossing noodles in a flaming wok at night. Sparks and steam rise, neon signs blur in the background. The camera slowly pushes in on the wok. Sound: sizzling oil, the clang of the wok, crowd chatter.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 5s · 1080p · 9:16 · on
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-street-food)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-135"></a>
+### Case 135: Wan 3.0 Prime · A Maple Leaf among the Koi (Wan 3.0 Prime · 枫叶落入锦鲤池) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-135"><img src="../../../images/wan-3/case135/preview.webp" width="700" alt="Wan 3.0 Prime · A Maple Leaf among the Koi"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-135)
+
+<details>
+<summary><strong>Prompt</strong> — Top-down view of a koi pond. Orange and white koi glide under floating lily pads, and a single maple leaf lands on the water, sending out slow ripples…</summary>
+
+~~~~text
+Top-down view of a koi pond. Orange and white koi glide under floating lily pads, and a single maple leaf lands on the water, sending out slow ripples. Locked-off camera, soft overcast light.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 5s · 1080p · 1:1 · off
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-koi-pond)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-136"></a>
+### Case 136: Wan 3.0 Prime · A Lighthouse in a Dusk Storm (Wan 3.0 Prime · 暮色风暴中的海岬灯塔) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-136"><img src="../../../images/wan-3/case136/preview.webp" width="700" alt="Wan 3.0 Prime · A Lighthouse in a Dusk Storm"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-136)
+
+<details>
+<summary><strong>Prompt</strong> — Wide shot of a lone lighthouse on a rocky headland in a storm at dusk. Huge waves burst against the rocks and the beam sweeps through the rain. The ca…</summary>
+
+~~~~text
+Wide shot of a lone lighthouse on a rocky headland in a storm at dusk. Huge waves burst against the rocks and the beam sweeps through the rain. The camera slowly pushes in from the sea.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 5s · 1080p · 16:9 · off
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-lighthouse-storm)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-137"></a>
+### Case 137: Wan 3.0 Prime · A Paper Plane through the Library (Wan 3.0 Prime · 纸飞机掠过阳光图书馆) — by Harold / KreatorFlow
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-137"><img src="../../../images/wan-3/case137/preview.webp" width="700" alt="Wan 3.0 Prime · A Paper Plane through the Library"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-137)
+
+<details>
+<summary><strong>Prompt</strong> — A paper plane glides through a sunlit library, past tall rows of books and dust floating in the light, and lands on an open notebook. The camera follo…</summary>
+
+~~~~text
+A paper plane glides through a sunlit library, past tall rows of books and dust floating in the light, and lands on an open notebook. The camera follows the plane in one smooth tracking shot.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 Prime · KreatorFlow · t2v · 5s · 1080p · 16:9 · off
+**来源**：Harold / KreatorFlow · [原帖](https://kreatorflow.ai/guides/wan-3-prompt-guide#wan-paper-plane)
+
+<sub>Preview © 2026 Harold / KreatorFlow · Prompt by Harold / KreatorFlow</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-142"></a>
+### Case 142: A Golden Retriever Splashes into the Sunset Surf (金毛犬奔入夕阳海浪) — by aditra
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-142"><img src="../../../images/wan-3/case142/preview.webp" width="700" alt="A Golden Retriever Splashes into the Sunset Surf"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-142)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — A golden retriever runs along the water's edge at sunset and splashes into a small wave. The camera tracks alongside at the dog's height. The sound of…</summary>
+
+~~~~text
+A golden retriever runs along the water's edge at sunset and splashes into a small wave. The camera tracks alongside at the dog's height. The sound of waves and splashing water.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 · Higgsfield · 未标注 · 6s · 720p · 16:9 · on
+**来源**：aditra · [原帖](https://aditra.com/prompts/motion)
+
+<sub>Preview © 2026 aditra · Prompt by aditra</sub>
 
 [目次に戻る](#table-of-contents)

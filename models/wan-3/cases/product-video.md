@@ -22,6 +22,8 @@
 - [Case 123: Wan 3.0 Prime · Toast on a Mustard Backdrop (Wan 3.0 Prime · 芥末黄背景上的吐司) — by Derk Zomer / Shotstack](#case-123)
 - [Case 124: Wan 3.0 Prime · Light Across Tortoiseshell Lenses (Wan 3.0 Prime · 光掠玳瑁太阳镜) — by Derk Zomer / Shotstack](#case-124)
 - [Case 128: Sliding Past an Illustrated Coral Coupe (掠过插画中的珊瑚红跑车) — by WeShop](#case-128)
+- [Case 139: Cranberry Sauce in a Copper-Ladle Pour (铜勺倾落的蔓越莓酱) — by Siray AI](#case-139)
+- [Case 140: A Turkey-Shaped Charcuterie Board (火鸡造型冷切拼盘的俯拍) — by Siray AI](#case-140)
 
 <a id="case-4"></a>
 ### Case 4: The Rhythm of Dough (面团的律动) — by Alibaba
@@ -493,5 +495,53 @@ Use the attached image as the first frame. One slow subtle lateral camera slide 
 **来源**：WeShop · [原帖](https://www.weshop.ai/solutions/ai-video-generation/gta-6-car-cinematic-video-wan-3)
 
 <sub>Preview © 2026 WeShop · Prompt by WeShop</sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-139"></a>
+### Case 139: Cranberry Sauce in a Copper-Ladle Pour (铜勺倾落的蔓越莓酱) — by Siray AI
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-139"><img src="../../../images/wan-3/case139/preview.webp" width="700" alt="Cranberry Sauce in a Copper-Ladle Pour"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-139)
+
+<details>
+<summary><strong>Prompt</strong> — Dramatic slow-motion macro shot of glossy cranberry sauce poured from a small copper ladle onto a white ceramic plate. Ribbons of sauce fold over them…</summary>
+
+~~~~text
+Dramatic slow-motion macro shot of glossy cranberry sauce poured from a small copper ladle onto a white ceramic plate. Ribbons of sauce fold over themselves, droplets catching warm side light from a window, deep red highlights, dark walnut table, shallow depth of field, 120fps look played back slowly, natural handheld micro-movement. Only food and hands-free cookware are visible; no people, no faces, no text.
+
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 · Siray AI · t2v · 5s · 720p · 16:9 · off
+**来源**：Siray AI · [原帖](https://blog.siray.ai/ai-food-video-prompts-wan-3-0/)
+
+<sub>Preview © 2026 Siray AI · Prompt by Siray AI</sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-140"></a>
+### Case 140: A Turkey-Shaped Charcuterie Board (火鸡造型冷切拼盘的俯拍) — by Siray AI
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-140"><img src="../../../images/wan-3/case140/preview.webp" width="700" alt="A Turkey-Shaped Charcuterie Board"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-140)
+
+<details>
+<summary><strong>Prompt</strong> — Overhead shot of a turkey-shaped charcuterie board: thinly sliced cured meat fanned into tail feathers, cheese cubes and crackers arranged as the body…</summary>
+
+~~~~text
+Overhead shot of a turkey-shaped charcuterie board: thinly sliced cured meat fanned into tail feathers, cheese cubes and crackers arranged as the body, rosemary sprigs and fresh cranberries as garnish. Warm tungsten light, slow steady push-in toward the board, soft falloff at the edges, rustic wooden table. No people, no faces, no text, no packaging or brand labels.
+
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 · Siray AI · t2v · 5s · 720p · 16:9 · off
+**来源**：Siray AI · [原帖](https://blog.siray.ai/ai-food-video-prompts-wan-3-0/)
+
+<sub>Preview © 2026 Siray AI · Prompt by Siray AI</sub>
 
 [Back to top](#table-of-contents)

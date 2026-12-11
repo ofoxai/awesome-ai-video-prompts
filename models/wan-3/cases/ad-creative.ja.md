@@ -12,6 +12,7 @@
 - [Case 84: Sunrise Pour-Over Coffee (晨光里的手冲咖啡) — by PixelDojo](#case-84)
 - [Case 125: A Three-Shot Red-Carpet Entrance (三镜头红毯入场) — by WeShop](#case-125)
 - [Case 126: A Blue Swimsuit Beach Lookbook (蓝色泳衣的海滩画报) — by WeShop](#case-126)
+- [Case 141: A Honey Recommendation from the Kitchen (厨房里的蜂蜜口碑推荐) — by aditra](#case-141)
 
 <a id="case-1"></a>
 ### Case 1: Minimalist Camera Concept Film (极简相机概念片) — by Alibaba
@@ -585,5 +586,30 @@ Use Image 1 as one adult swimwear-fashion model in her existing opaque dark blue
 **来源**：WeShop · [原帖](https://www.weshop.ai/solutions/ai-video-generation/wan-3-0-swimwear-lookbook-video)
 
 <sub>Preview © 2026 WeShop · Prompt by WeShop</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-141"></a>
+### Case 141: A Honey Recommendation from the Kitchen (厨房里的蜂蜜口碑推荐) — by aditra
+
+<a href="https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-141"><img src="../../../images/wan-3/case141/preview.webp" width="394" alt="A Honey Recommendation from the Kitchen"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-141)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — A woman in her thirties stands in a bright home kitchen and holds a small glass jar of honey with a plain brown paper label up to the camera. She smil…</summary>
+
+~~~~text
+A woman in her thirties stands in a bright home kitchen and holds a small glass jar of honey with a plain brown paper label up to the camera. She smiles and says: "This is the only honey I buy now." Handheld phone video, natural window light.
+~~~~
+
+</details>
+
+**参数**：Wan 3.0 · Higgsfield · 未标注 · 6s · 720p · 9:16 · on
+**来源**：aditra · [原帖](https://aditra.com/prompts/ugc)
+
+<sub>Preview © 2026 aditra · Prompt by aditra</sub>
 
 [目次に戻る](#table-of-contents)

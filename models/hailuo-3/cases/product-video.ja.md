@@ -7,6 +7,7 @@
 - [Case 174: Running Shoes in Golden Light (金色夕阳里的跑鞋广告) — by @Zyrellix](#case-174)
 - [Case 184: A Lemon Squeezes Out Glass Beads (柠檬里挤出一串玻璃珠) — by @GlennHasABeard](#case-184)
 - [Case 187: H3 Max · OREO Twist, Lick, Dunk (H3 Max · 奥利奥扭开、舔一舔、泡一泡) — by @itxabdullaa](#case-187)
+- [Case 192: Cream Clouds in an Iced Coffee (冰咖啡里的奶油云) — by @GlennHasABeard](#case-192)
 
 <a id="case-174"></a>
 ### Case 174: Running Shoes in Golden Light (金色夕阳里的跑鞋广告) — by @Zyrellix
@@ -105,5 +106,30 @@ TENSION: Macro split-screen tension; hands holding the OREO cookie from both sid
 **来源**：@itxabdullaa · [原帖](https://x.com/itxabdullaa/status/2097647954354160120)
 
 <sub>Preview © 2026 @itxabdullaa · Prompt by @itxabdullaa</sub>
+
+[目次に戻る](#table-of-contents)
+
+<a id="case-192"></a>
+### Case 192: Cream Clouds in an Iced Coffee (冰咖啡里的奶油云) — by @GlennHasABeard
+
+<a href="https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-192"><img src="../../../images/hailuo-3/case192/preview.webp" width="700" alt="Cream Clouds in an Iced Coffee"></a>
+
+▶ [ofox.ai で動画をすべて見る](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-192)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — slowly sinks down through the coffee in soft billowing clouds</summary>
+
+~~~~text
+slowly sinks down through the coffee in soft billowing clouds
+~~~~
+
+</details>
+
+**参数**：MiniMax H3 · ComfyUI · 未标注 · 15s · 未标注 · 未标注 · 未标注
+**来源**：@GlennHasABeard · [原帖](https://x.com/GlennHasABeard/status/2118329520738459859)
+
+<sub>Preview © 2026 @GlennHasABeard · Prompt by @GlennHasABeard</sub>
 
 [目次に戻る](#table-of-contents)

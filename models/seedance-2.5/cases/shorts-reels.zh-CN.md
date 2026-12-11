@@ -26,6 +26,10 @@
 - [Case 122: Following a Runaway Pink Bubble (追着粉色泡泡穿过纽约) — by @AIwithSynthia](#case-122)
 - [Case 124: Ten Stops across Japan (十站日本旅行影像) — by @Xaroon_x](#case-124)
 - [Case 128: The Impossible Street Football Shot (霓虹街头的足球奇迹) — by @AIwithkhan](#case-128)
+- [Case 133: A Cinematic Walk through New York City (穿行纽约地标的电影感旅行) — by @Xaroon_x](#case-133)
+- [Case 135: Dragon-Rider POV above an Alpine Lake (骑龙飞越高山湖泊) — by @xnouraya](#case-135)
+- [Case 136: A Baby Alpaca’s First Convertible Ride (小羊驼的第一次敞篷车旅行) — by @doctorwasif](#case-136)
+- [Case 138: Morning Rooftop Yoga on a Handheld Camcorder (手持镜头里的清晨天台瑜伽) — by @doctorwasif](#case-138)
 
 <a id="case-28"></a>
 ### Case 28: Panda cub in the forest (熊猫幼崽) — by ByteDance
@@ -743,5 +747,186 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 **来源**：[@AIwithkhan](https://x.com/AIwithkhan) · [原帖](https://x.com/AIwithkhan/status/2124859693214662830)
 
 <sub>Preview © 2026 <a href="https://x.com/AIwithkhan/status/2124859693214662830">@AIwithkhan</a> · Prompt by <a href="https://x.com/AIwithkhan/status/2124859693214662830">@AIwithkhan</a></sub>
+
+[返回目录](#table-of-contents)
+
+<a id="case-133"></a>
+### Case 133: A Cinematic Walk through New York City (穿行纽约地标的电影感旅行) — by @Xaroon_x
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-133"><img src="../../../images/seedance-2.5/case133/preview.webp" width="700" alt="A Cinematic Walk through New York City"></a>
+
+▶ [在 ofox.ai 观看完整视频](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-133)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — EXACT 30 SECONDS  Aspect Ratio: 16:9  Create an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 …</summary>
+
+~~~~text
+EXACT 30 SECONDS
+
+Aspect Ratio: 16:9
+
+Create an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 exploring New York City, USA. Preserve his exact facial identity, hairstyle, beard, skin tone and body proportions. Maintain the same olive-green travel jacket, white T-shirt, black cargo trousers, white sneakers, black backpack and wristwatch in every shot. Use the facial close-up panels of @image1 for identity consistency and the headless full-body panels for wardrobe and body proportions.
+
+Create a professional 30-second travel documentary with 10 visually distinct shots, realistic human performance, cinematic multi-angle cinematography and smooth narrative continuity.
+
+00:00–00:03 — Times Square: Medium-wide 28mm handheld backward tracking shot. The vlogger smiles and gestures toward enormous digital billboards while yellow taxis and pedestrians move naturally behind him.
+
+00:03–00:06 — Brooklyn Bridge: Wide 24mm stabilized backward tracking shot as he walks along the pedestrian walkway with historic stone towers, suspension cables and Manhattan skyline.
+
+00:06–00:09 — Statue of Liberty: 50mm cinematic push-in at a New York Harbor viewpoint. The vlogger points toward the monument while realistic ferries and water reflections appear in the background.
+
+00:09–00:12 — Manhattan Streets: Dynamic 35mm lateral tracking shot. A yellow taxi passes naturally as the vlogger walks and speaks to camera.
+
+00:12–00:15 — Central Park: Smooth 35mm Steadicam push-in as he explores tree-lined pathways with green landscapes and distant skyscrapers.
+
+00:15–00:18 — Vlogger Close-Up: Intimate 85mm close-up with sharp eye focus, realistic facial expressions, natural dialogue and soft green background.
+
+00:18–00:21 — Empire State Building: Dramatic 24mm low-angle upward tilt revealing the iconic skyscraper as the vlogger looks upward and gestures toward it.
+
+00:21–00:24 — Midtown Manhattan: 50mm smooth backward tracking shot as he walks through towering skyscrapers while speaking directly to the audience.
+
+00:24–00:27 — Brooklyn Waterfront: Spectacular 35mm semicircular 180-degree orbit revealing the Manhattan skyline across the East River during golden hour.
+
+00:27–00:30 — Final Closing: 40mm slow cinematic dolly-out as the vlogger walks beside the waterfront, turns toward the camera and smiles with the glowing Manhattan skyline behind him. Fade to black exactly at 30 seconds.
+
+Cinematography: Professional cinema-camera aesthetics, realistic lens characteristics, natural depth of field, smooth physically achievable camera movement, cinematic composition, authentic motion blur and subtle film grain.
+
+Lighting: Natural daylight transitioning subtly into golden-hour warmth. Realistic shadows, physically accurate reflections and consistent environmental lighting.
+
+Audio: Original upbeat cinematic travel music combining acoustic guitar, electronic percussion, bass and orchestral strings. Gradually build the score, soften it during dialogue, reach an emotional peak during the skyline reveal and finish with a warm orchestral chord. Include authentic New York traffic, yellow taxi engines, horns, pedestrians, footsteps, harbor breeze and river ambience. Natural synchronized dialogue with clear voice priority.
+
+Performance: Natural walking, realistic hand gestures, authentic facial expressions, subtle eye movement, confident travel-vlogger personality and believable interaction with the environment.
+
+Continuity: Same face, beard, hairstyle, clothing, backpack, accessories and body proportions in all 10 shots. Maintain realistic geography, consistent lighting and seamless visual progression. No random locations or unnecessary characters.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · Wizstar AI · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@Xaroon_x](https://x.com/Xaroon_x) · [原帖](https://x.com/Xaroon_x/status/2122266663987155105)
+
+<sub>Preview © 2026 <a href="https://x.com/Xaroon_x/status/2122266663987155105">@Xaroon_x</a> · Prompt by <a href="https://x.com/Xaroon_x/status/2122266663987155105">@Xaroon_x</a></sub>
+
+[返回目录](#table-of-contents)
+
+<a id="case-135"></a>
+### Case 135: Dragon-Rider POV above an Alpine Lake (骑龙飞越高山湖泊) — by @xnouraya
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-135"><img src="../../../images/seedance-2.5/case135/preview.webp" width="394" alt="Dragon-Rider POV above an Alpine Lake"></a>
+
+▶ [在 ofox.ai 观看完整视频](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-135)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — Ultra-realistic cinematic fantasy adventure, first-person POV of a fearless rider flying on the back of a massive, ancient dragon over a breathtaking …</summary>
+
+~~~~text
+Ultra-realistic cinematic fantasy adventure, first-person POV of a fearless rider flying on the back of a massive, ancient dragon over a breathtaking alpine mountain landscape. The rider's hands firmly grip the worn leather saddle, with long brown hair and rugged medieval leather sleeves visible in the foreground. The dragon has enormous textured wings, dark bronze and golden scales, sharp spines running along its neck and back, and powerful muscular shoulders.
+
+Below lies a spectacular turquoise alpine lake surrounded by towering snow-capped mountains, steep green valleys, dense pine forests, winding mountain roads, and tiny lakeside villages. The dragon glides smoothly through the mountain valley, occasionally tilting its head and adjusting its wings as cool clouds and mist pass by.
+
+The camera captures an immersive over-the-shoulder first-person perspective, with subtle natural camera movement, realistic dragon wing motion, atmospheric depth, detailed environmental textures, and breathtaking aerial cinematography.
+
+Bright natural daylight, volumetric clouds, realistic shadows, photorealistic water reflections, epic fantasy film aesthetics, Hollywood-level CGI, Unreal Engine 5 quality, 4K detail, cinematic color grading, seamless movement, vertical 9:16 format. No text, no logos, no watermark.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@xnouraya](https://x.com/xnouraya) · [原帖](https://x.com/xnouraya/status/2126173280969331071)
+
+<sub>Preview © 2026 <a href="https://x.com/xnouraya/status/2126173280969331071">@xnouraya</a> · Prompt by <a href="https://x.com/xnouraya/status/2126173280969331071">@xnouraya</a></sub>
+
+[返回目录](#table-of-contents)
+
+<a id="case-136"></a>
+### Case 136: A Baby Alpaca’s First Convertible Ride (小羊驼的第一次敞篷车旅行) — by @doctorwasif
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-136"><img src="../../../images/seedance-2.5/case136/preview.webp" width="700" alt="A Baby Alpaca’s First Convertible Ride"></a>
+
+▶ [在 ofox.ai 观看完整视频](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-136)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — A young woman (Image 1 for exact face and hair) sits low in the driver&#x27;s seat of a pastel-blue open-top convertible parked outside a rustic countrysid…</summary>
+
+~~~~text
+A young woman (Image 1 for exact face and hair) sits low in the driver's seat of a pastel-blue open-top convertible parked outside a rustic countryside farmhouse, cradling a fluffy cream-colored baby alpaca. She lifts it toward the camera, smiles affectionately and says: "우리 애기에요."
+
+**Six hard-cut scenes, always the exact same locked framing:**
+
+1. **Farmhouse:** She places the alpaca on the passenger seat over a soft blanket, fastens her seatbelt and starts the engine. The alpaca's ears swivel. She asks: "준비됐어?" The alpaca softly hums.
+
+2. **Driving:** The car cruises along a sunny country road surrounded by sunflowers and green fields. Wind blows her hair and ruffles the alpaca's fleece. She laughs and yells: "으아, 내 머리!"
+
+3. **Snack time:** She holds up a small alpaca treat. The alpaca eagerly stretches its neck and hums. She teases: "간식 줄까?!"
+
+4. **Countryside:** At a quiet crossroads, she rests her chin on her hand, looks at the sky and sighs: "오늘 날씨가 진짜.."
+
+5. **Arrival:** The car stops beside a sunflower meadow. Engine off, scenery still. She smiles at the camera, reaches toward the lens and says: "도착! 다녀올게요." Her hand covers the lens and the video ends.
+
+**Visual continuity:** Keep her face and hairstyle exactly as @Image 1, never its background. The same pastel-blue convertible, cream leather interior, white stitching, chrome trim and retro dashboard throughout. The same small cream baby alpaca in every scene. Roof completely open at all times — absolutely no roof or roof panels.
+
+**Camera:** One fixed, slightly wide-angle viewpoint positioned low on the center console, showing both occupants. Identical framing and focal length in every cut. No camera movement, zoom, reframing or visible filming equipment.
+
+**Style:** Photorealistic live-action, authentic self-filmed countryside vlog. Natural skin pores, individual alpaca wool fibers, subtle film grain, realistic daylight and motion. No beauty filters, CGI, 3D-rendered appearance or artificial gloss. Sharp details even during motion.
+
+**Audio:** Diegetic sound only. No background music whatsoever. Natural Korean dialogue with visible lips perfectly synchronized, engine startup, road and wind noise, birdsong and the alpaca's soft humming. No voiceover.
+
+No subtitles, text, logos, watermarks, reference sheets or duplicated subjects.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · TapNow · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@doctorwasif](https://x.com/doctorwasif) · [原帖](https://x.com/doctorwasif/status/2125463931384909872)
+
+<sub>Preview © 2026 <a href="https://x.com/doctorwasif/status/2125463931384909872">@doctorwasif</a> · Prompt by <a href="https://x.com/doctorwasif/status/2125463931384909872">@doctorwasif</a></sub>
+
+[返回目录](#table-of-contents)
+
+<a id="case-138"></a>
+### Case 138: Morning Rooftop Yoga on a Handheld Camcorder (手持镜头里的清晨天台瑜伽) — by @doctorwasif
+
+<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-138"><img src="../../../images/seedance-2.5/case138/preview.webp" width="700" alt="Morning Rooftop Yoga on a Handheld Camcorder"></a>
+
+▶ [在 ofox.ai 观看完整视频](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-138)
+
+**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
+
+<details>
+<summary><strong>Prompt</strong> — Preserve image’s exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout. Authentic early-2000s Southeast Asian/…</summary>
+
+~~~~text
+Preserve image’s exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout. Authentic early-2000s Southeast Asian/Korean home-video atmosphere.
+
+Location: Simple residential house terrace with concrete steps, worn yoga mat, low boundary wall, potted plants, tangled overhead wires, soft morning light. No commercial activity.
+
+- 0–3s: Chaotic handheld camera swings, thumb briefly covers lens. Friend whispers, “Is it recording?”
+- 3–6s: She sits cross-legged on the mat, closes eyes, breathes calmly.
+- 6–9s: Raises arms and slowly folds forward into a stretch.
+- 9–12s: Notices camera, gives a shy finger wave and smile.
+- 12–16s: Moves into downward dog, naturally adjusting her heels.
+- 16–22s: Two curious kids peek over the wall, hide, then reappear giggling and waving. She laughs and waves back.
+- 22–26s: Rolls up mat and sits on the terrace steps.
+- 26–30s: Holds hot tea, blows on it, takes a sip, smiles directly at camera. Abrupt cut to black.
+
+Visual style: Extremely raw, shaky handheld early-2000s DV camcorder footage. Unplanned framing, accidental cropping, autofocus hunting, exposure pumping, motion blur, rolling shutter, digital noise, compression artifacts, faded desaturated colors, washed-out highlights. Imperfect amateur home-video realism.
+
+Audio: Natural ambience only—birds, breeze, distant motorcycles, camera handling, whispered conversation, laughter, children giggling, breathing, mat movement and tea glass clink. No music.
+
+Strictly avoid: Posing, commercial aesthetics, cinematic glamour, stabilization, perfect composition, modern color grading.
+~~~~
+
+</details>
+
+**参数**：Seedance 2.5 · TapNow · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：[@doctorwasif](https://x.com/doctorwasif) · [原帖](https://x.com/doctorwasif/status/2122201520599122207)
+
+<sub>Preview © 2026 <a href="https://x.com/doctorwasif/status/2122201520599122207">@doctorwasif</a> · Prompt by <a href="https://x.com/doctorwasif/status/2122201520599122207">@doctorwasif</a></sub>
 
 [返回目录](#table-of-contents)

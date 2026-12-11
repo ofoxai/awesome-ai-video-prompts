@@ -21,6 +21,7 @@
 - [Case 176: TIDAL Forged from Waves (巨浪凝成 TIDAL 字样) — by @CharaspowerAI](#case-176)
 - [Case 177: Cartoon Chaos on a Desktop (卡通角色闹翻电脑桌面) — by @SimplyAnnisa](#case-177)
 - [Case 178: RIFT Tears through Space (空间裂隙凝成 RIFT 标题) — by @CharaspowerAI](#case-178)
+- [Case 195: Glass Shards Become SHATTER (玻璃碎片凝成 SHATTER) — by @CharaspowerAI](#case-195)
 
 <a id="case-13"></a>
 ### Case 13: Beat-Synced Spaghetti-Western Title Sequence (西部片节拍标题动画) — by @itsphotogptai
@@ -861,6 +862,31 @@ High-end sci-fi title sequence beginning with a razor-thin line of white energy 
 
 **参数**：MiniMax H3 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
 **来源**：@CharaspowerAI · [原帖](https://x.com/CharaspowerAI/status/2101989866762354988)
+
+<sub>Preview © 2026 @CharaspowerAI · Prompt by @CharaspowerAI</sub>
+
+[Back to top](#table-of-contents)
+
+<a id="case-195"></a>
+### Case 195: Glass Shards Become SHATTER (玻璃碎片凝成 SHATTER) — by @CharaspowerAI
+
+<a href="https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-195"><img src="../../../images/hailuo-3/case195/preview.webp" width="700" alt="Glass Shards Become SHATTER"></a>
+
+▶ [Watch the full video on ofox.ai](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-ai-video-prompts#case-195)
+
+**输入素材**：未公开 —— 本案例未收录可用的输入素材，请参阅来源
+
+<details>
+<summary><strong>Prompt</strong> — Premium action-film title sequence beginning with a gigantic transparent glass monolith floating against complete blackness. A tiny projectile impacts…</summary>
+
+~~~~text
+Premium action-film title sequence beginning with a gigantic transparent glass monolith floating against complete blackness. A tiny projectile impacts the exact center and an intricate network of cracks instantly races across the entire surface. The camera pushes directly into one expanding fracture, traveling through the microscopic crystalline structure as tension builds everywhere. Suddenly the monolith violently detonates into millions of glass fragments. The camera performs a fast 360-degree orbital move through the suspended crystal storm as every shard reflects sharp beams of cinematic light. An invisible force begins pulling selected fragments together, constructing the enormous word "SHATTER" from overlapping razor-thin glass shards. The completed transparent typography refracts the entire environment like a giant prism before another pressure wave passes through it, producing thousands of secondary fractures. The letters explode outward directly toward the lens in spectacular ultra slow motion. Extremely detailed glass physics, realistic refraction and caustics, elegant brutality, premium Hollywood VFX.
+~~~~
+
+</details>
+
+**参数**：MiniMax H3 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
+**来源**：@CharaspowerAI · [原帖](https://x.com/CharaspowerAI/status/2096554023809695817)
 
 <sub>Preview © 2026 @CharaspowerAI · Prompt by @CharaspowerAI</sub>
 
