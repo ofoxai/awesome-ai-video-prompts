@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
-  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-479-blue.svg" alt="Case count: 479"></a>
+  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-478-blue.svg" alt="Case count: 478"></a>
   <a href="#table-of-contents"><img src="https://img.shields.io/badge/models-3-blue.svg" alt="Models: 3"></a>
   <a href="https://app.ofox.ai/playground?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Try-on%20Ofox-orange.svg" alt="Try on Ofox"></a>
   <a href="https://app.ofox.ai?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Get-API%20Key-brightgreen.svg" alt="Get API Key"></a>
@@ -16,7 +16,7 @@
 # Awesome AI Video Prompts
 
 現行世代の AI 動画生成モデルのプロンプト・パラメータ・実出力のコレクションです。
-**3 モデル・479 事例**、プロンプト全文（未編集）、公開済みパラメータ、
+**3 モデル・478 事例**、プロンプト全文（未編集）、公開済みパラメータ、
 プレビューフレームを掲載し、収集済みの出力には再生リンクを付けています。収集と検証、そして「自社実行」と
 明記した事例の実行は
 [Ofox](https://ofox.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts)
@@ -42,7 +42,7 @@ API キーの取得は
 
 | | モデル | 事例数 | 一覧 |
 |:---:|---|---:|---|
-| <a href="models/seedance-2.5/README.ja.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — ByteDance<br><sub>4〜30秒 · 最大 1080p · 8 アスペクト比 · 音声同期</sub> | 152 | [事例](models/seedance-2.5/README.ja.md) · [事例ページ](https://ofox.ai/ja/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
+| <a href="models/seedance-2.5/README.ja.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — ByteDance<br><sub>4〜30秒 · 最大 1080p · 8 アスペクト比 · 音声同期</sub> | 151 | [事例](models/seedance-2.5/README.ja.md) · [事例ページ](https://ofox.ai/ja/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/hailuo-3/README.ja.md"><img src="images/hailuo-3/case1/preview.webp" width="160" alt="MiniMax Hailuo 3"></a> | **MiniMax Hailuo 3** — MiniMax<br><sub>テキスト / 画像 / 参照から動画 · ネイティブ音声</sub> | 187 | [事例](models/hailuo-3/README.ja.md) · [事例ページ](https://ofox.ai/ja/hailuo-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/wan-3/README.ja.md"><img src="images/wan-3/case1/preview.webp" width="160" alt="Tongyi Wanxiang Wan 3.0"></a> | **通義万相 Wan 3.0** — Alibaba<br><sub>2〜30秒 · 最大 1080p · 参照生成 / 開始終了フレーム / 編集 / 延長</sub> | 140 | [事例](models/wan-3/README.ja.md) · [事例ページ](https://ofox.ai/ja/wan-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 
@@ -96,8 +96,8 @@ PR 歓迎です。事例が属するモデルのフォルダ（`models/<モデ�
 事例は 3 種類のソースから成り、それぞれ個別にクレジットしています。構成はモデルごとに
 異なります。
 
-- **Seedance 2.5**（152 件）—— 公式 24 件は Seed チームの発表と 火山方舟 / BytePlus
-  ModelArk ドキュメントより。コミュニティ 113 件は X/Twitter・bilibili の原作者を個別に
+- **Seedance 2.5**（151 件）—— 公式 24 件は Seed チームの発表と 火山方舟 / BytePlus
+  ModelArk ドキュメントより。コミュニティ 112 件は X/Twitter・bilibili の原作者を個別に
   クレジットし、収録前に原投稿と照合済み。15 件は Ofox API での自社実行で `Ofox 实测`
   と表示、`费用` 行を持つ唯一の事例群です。
 - **MiniMax Hailuo 3**（187 件）—— 公式 3 件は MiniMax 自身の HuggingFace モデルカードに

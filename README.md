@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
-  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-479-blue.svg" alt="Case count: 479"></a>
+  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-478-blue.svg" alt="Case count: 478"></a>
   <a href="#table-of-contents"><img src="https://img.shields.io/badge/models-3-blue.svg" alt="Models: 3"></a>
   <a href="https://app.ofox.ai/playground?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Try-on%20Ofox-orange.svg" alt="Try on Ofox"></a>
   <a href="https://app.ofox.ai?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Get-API%20Key-brightgreen.svg" alt="Get API Key"></a>
@@ -16,7 +16,7 @@
 # Awesome AI Video Prompts
 
 Prompts, parameters, and real output for the current generation of AI video
-models — **479 cases across 3 models**, with complete, unedited prompts,
+models — **478 cases across 3 models**, with complete, unedited prompts,
 disclosed request parameters, and preview frames. Playable clips are linked
 where collected. Collected, verified, and (where marked) run through
 [Ofox](https://ofox.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts),
@@ -41,7 +41,7 @@ Get a key: [app.ofox.ai](https://app.ofox.ai?utm_source=github&utm_medium=readme
 
 | | Model | Cases | Browse |
 |:---:|---|---:|---|
-| <a href="models/seedance-2.5/README.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — ByteDance<br><sub>4–30s · up to 1080p · 8 aspect ratios · synced audio</sub> | 152 | [cases](models/seedance-2.5/README.md) · [prompts page](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
+| <a href="models/seedance-2.5/README.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — ByteDance<br><sub>4–30s · up to 1080p · 8 aspect ratios · synced audio</sub> | 151 | [cases](models/seedance-2.5/README.md) · [prompts page](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/hailuo-3/README.md"><img src="images/hailuo-3/case1/preview.webp" width="160" alt="MiniMax Hailuo 3"></a> | **MiniMax Hailuo 3** — MiniMax<br><sub>text / image / reference to video · native audio</sub> | 187 | [cases](models/hailuo-3/README.md) · [prompts page](https://ofox.ai/hailuo-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/wan-3/README.md"><img src="images/wan-3/case1/preview.webp" width="160" alt="Tongyi Wanxiang Wan 3.0"></a> | **Tongyi Wanxiang Wan 3.0** — Alibaba<br><sub>2–30s · up to 1080p · reference / first-last frame / edit / extend</sub> | 140 | [cases](models/wan-3/README.md) · [prompts page](https://ofox.ai/wan-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 
@@ -107,8 +107,8 @@ truth and can be edited directly.
 Cases come from three kinds of source, credited differently on each one, and
 the mix is different per model:
 
-- **Seedance 2.5** (152) — 24 official ByteDance cases from the Seed team's
-  posts and the 火山方舟 / BytePlus ModelArk docs; 113 community cases credited
+- **Seedance 2.5** (151) — 24 official ByteDance cases from the Seed team's
+  posts and the 火山方舟 / BytePlus ModelArk docs; 112 community cases credited
   individually to their X/Twitter or bilibili author and re-verified against
   the original post; 15 our own runs through the Ofox API, marked `Ofox 实测`
   and the only ones carrying a `费用` line.

@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
-  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-479-blue.svg" alt="Case count: 479"></a>
+  <a href="#table-of-contents"><img src="https://img.shields.io/badge/cases-478-blue.svg" alt="Case count: 478"></a>
   <a href="#table-of-contents"><img src="https://img.shields.io/badge/models-3-blue.svg" alt="Models: 3"></a>
   <a href="https://app.ofox.ai/playground?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Try-on%20Ofox-orange.svg" alt="Try on Ofox"></a>
   <a href="https://app.ofox.ai?utm_source=github&utm_medium=badge&utm_campaign=awesome-ai-video-prompts"><img src="https://img.shields.io/badge/Get-API%20Key-brightgreen.svg" alt="Get API Key"></a>
@@ -15,7 +15,7 @@
 
 # Awesome AI Video Prompts
 
-当代 AI 视频模型的提示词、参数与真实成片合集 —— **3 个模型、479 个案例**，保留完整
+当代 AI 视频模型的提示词、参数与真实成片合集 —— **3 个模型、478 个案例**，保留完整
 未删改的提示词、已公开参数与预览帧；已收集成片的案例附播放链接。由
 [Ofox](https://ofox.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts)
 收集、核对，标注为自跑的那些也是通过 Ofox 调用的 —— 三个模型在 Ofox 上共用同一个
@@ -40,7 +40,7 @@ curl -X POST https://api.ofox.ai/v1/videos \
 
 | | 模型 | 案例数 | 浏览 |
 |:---:|---|---:|---|
-| <a href="models/seedance-2.5/README.zh-CN.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — 字节跳动<br><sub>4–30 秒 · 最高 1080p · 8 种宽高比 · 自带同步音频</sub> | 152 | [案例](models/seedance-2.5/README.zh-CN.md) · [案例页](https://ofox.ai/zh/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
+| <a href="models/seedance-2.5/README.zh-CN.md"><img src="images/seedance-2.5/case1/preview.webp" width="160" alt="Seedance 2.5"></a> | **Seedance 2.5** — 字节跳动<br><sub>4–30 秒 · 最高 1080p · 8 种宽高比 · 自带同步音频</sub> | 151 | [案例](models/seedance-2.5/README.zh-CN.md) · [案例页](https://ofox.ai/zh/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/hailuo-3/README.zh-CN.md"><img src="images/hailuo-3/case1/preview.webp" width="160" alt="MiniMax Hailuo 3"></a> | **MiniMax Hailuo 3** — MiniMax<br><sub>文生 / 图生 / 参考生视频 · 原生音轨</sub> | 187 | [案例](models/hailuo-3/README.zh-CN.md) · [案例页](https://ofox.ai/zh/hailuo-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 | <a href="models/wan-3/README.zh-CN.md"><img src="images/wan-3/case1/preview.webp" width="160" alt="通义万相 Wan 3.0"></a> | **通义万相 Wan 3.0** — 阿里巴巴<br><sub>2–30 秒 · 最高 1080p · 参考生视频 / 首尾帧 / 视频编辑 / 延长</sub> | 140 | [案例](models/wan-3/README.zh-CN.md) · [案例页](https://ofox.ai/zh/wan-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-video-prompts) |
 
@@ -88,8 +88,8 @@ curl -X POST https://api.ofox.ai/v1/videos \
 
 案例来自三类来源，每条下方分别署名，各模型的构成不同：
 
-- **Seedance 2.5**（152 条）—— 24 条字节跳动官方素材，来自 Seed 团队的发布与
-  火山方舟 / BytePlus ModelArk 文档；113 条社区作品，逐条署名到 X/Twitter 或 B 站原作者，
+- **Seedance 2.5**（151 条）—— 24 条字节跳动官方素材，来自 Seed 团队的发布与
+  火山方舟 / BytePlus ModelArk 文档；112 条社区作品，逐条署名到 X/Twitter 或 B 站原作者，
   收录前均核对过原帖；15 条是我们自己通过 Ofox API 跑的，标为 `Ofox 实测`，也是全仓唯一
   带 `费用` 行的案例。
 - **MiniMax Hailuo 3**（187 条）—— 3 条官方案例取自 MiniMax 自家 HuggingFace 模型卡里的

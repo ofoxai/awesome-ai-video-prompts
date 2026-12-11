@@ -26,7 +26,6 @@
 - [Case 122: Following a Runaway Pink Bubble (追着粉色泡泡穿过纽约) — by @AIwithSynthia](#case-122)
 - [Case 124: Ten Stops across Japan (十站日本旅行影像) — by @Xaroon_x](#case-124)
 - [Case 128: The Impossible Street Football Shot (霓虹街头的足球奇迹) — by @AIwithkhan](#case-128)
-- [Case 131: Following a Silver Dart through a Greenhouse (追随银镖穿过玻璃温室) — by @Aqsahere_](#case-131)
 - [Case 133: A Cinematic Walk through New York City (穿行纽约地标的电影感旅行) — by @Xaroon_x](#case-133)
 - [Case 135: Dragon-Rider POV above an Alpine Lake (骑龙飞越高山湖泊) — by @xnouraya](#case-135)
 - [Case 136: A Baby Alpaca’s First Convertible Ride (小羊驼的第一次敞篷车旅行) — by @doctorwasif](#case-136)
@@ -748,31 +747,6 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 **来源**：[@AIwithkhan](https://x.com/AIwithkhan) · [原帖](https://x.com/AIwithkhan/status/2124859693214662830)
 
 <sub>Preview © 2026 <a href="https://x.com/AIwithkhan/status/2124859693214662830">@AIwithkhan</a> · Prompt by <a href="https://x.com/AIwithkhan/status/2124859693214662830">@AIwithkhan</a></sub>
-
-[Back to top](#table-of-contents)
-
-<a id="case-131"></a>
-### Case 131: Following a Silver Dart through a Greenhouse (追随银镖穿过玻璃温室) — by @Aqsahere_
-
-<a href="https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-131"><img src="../../../images/seedance-2.5/case131/preview.webp" width="700" alt="Following a Silver Dart through a Greenhouse"></a>
-
-▶ [Watch the full video on ofox.ai](https://ofox.ai/seedance-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2-5#case-131)
-
-**输入素材**：未公开 —— 原作者只发布了成片，未提供输入素材
-
-<details>
-<summary><strong>Prompt</strong> — Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse f…</summary>
-
-~~~~text
-Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
-~~~~
-
-</details>
-
-**参数**：Seedance 2.5 · ElevenCreative · 未标注 · 未标注 · 未标注 · 未标注 · 未标注
-**来源**：[@Aqsahere_](https://x.com/Aqsahere_) · [原帖](https://x.com/Aqsahere_/status/2127386601680687114)
-
-<sub>Preview © 2026 <a href="https://x.com/Aqsahere_/status/2127386601680687114">@Aqsahere_</a> · Prompt by <a href="https://x.com/Aqsahere_/status/2127386601680687114">@Aqsahere_</a></sub>
 
 [Back to top](#table-of-contents)
 
