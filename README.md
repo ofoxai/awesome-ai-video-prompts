@@ -101,6 +101,7 @@ truth and can be edited directly.
 - [jamez-bondos/awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) —
   the same idea for image generation, and the format this repo's case layout
   learned from.
+- [yygmind/aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) — Open prompt templates, a CLI validator and a [video gallery](https://prompts.aigcultra.com/videos) for comparing how different models interpret the same starting image and camera direction.
 
 ## Acknowledgements
 
