@@ -101,6 +101,7 @@ truth and can be edited directly.
 - [jamez-bondos/awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) —
   the same idea for image generation, and the format this repo's case layout
   learned from.
+- [yygmind/aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) — MIT-licensed cross-model AI video prompt dataset, CLI validator & free browser workbench ([prompts.aigcultra.com](https://prompts.aigcultra.com)) covering Meta Muse Video 2, Kling 4.5/4.0, Seedance 2.6, MiniMax H3, Veo 3.1, Gemini Omni, HappyWan & FLUX 3.1 with 58 side-by-side I2V benchmark clips.
 
 ## Acknowledgements
 
